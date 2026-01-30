@@ -1,0 +1,121 @@
+<html>
+<head>
+<title> Hobbies & Interests </title>
+<link rel="shortcut icon" type="image/png" href="Mglory.png">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" type="text/css" href="style.css">
+
+<style>
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+}
+
+.card-wide {
+    grid-column: span 2;
+}
+
+.card-tall {
+    grid-row: span 2; 
+}
+</style>
+
+</head>
+<body>
+
+<div class="navbar"> 
+  <a href="Home.html"; target="_blank">Home Page</a>
+  <a href="BackInfo.html"; target="_blank">Background Information</a>
+  <a href="BackEdu.html"; target="_blank">Background Education</a>
+  <a class="active" href="HI.html">Hobbies & Interests</a> 
+  <a href="Gallery.html"; target="_blank">Gallery</a>
+</div>
+
+<div class="hobby-grid">
+    <div class="card card-wide">
+        <h3>🎸 Guitar</h3>
+        <p>Playing acoustic and ukulele since 2020.</p>
+    </div>
+    <div class="card card-tall">
+        <h3>🎮 Gaming</h3>
+	<ul type="disc">
+	<li>Genshin Impact</li>
+	<li>Cookie Run: Kingdom</li>
+	<li>Mobile Legends: Bang Bang</li>
+	</ul>
+    </div>
+    <div class="card card-tall">
+        <h3>🎶 Favourite Artists</h3>
+	<ul type="disc">
+	<li>Wave to Earth</li>
+	<li>Daniel Ceasar</li>
+	<li>Cortis</li>
+	<li>Illit</li>
+	<li>Enhypen</li>
+	</ul>
+    </div>
+    <div class="card">
+        <h3>👠 Fashion</h3>
+        <p>Must slay the fashion sense everytime I go out.</p>
+    </div>
+    <div class="card">
+        <h3>🐱 Cats</h3>
+	<p>I love cats, they are my happiness pills in this world.</p>
+    </div>
+    <div class="card">
+        <h3>🍵 Matcha Lover</h3>
+	<p>Making and drinking Matcha drinks anytime I can.</p>
+    </div>
+    <div class="card card-wide">
+        <h3>📸 Photography</h3>
+	<p>Taking photos of cute cats and picturesque views.</p>
+    </div>
+    <div class="card">
+        <h3>🎤 Singing</h3>
+        <p>Singing my heart out as a hobby.</p>
+    </div>
+</div>
+
+<center>
+<br>
+<h2>MY FAVOURITE SONG</h2>
+<h3>Zara Larsson - Midnight Sun (Live)</h3>
+<br>
+
+<video width="1000" controls>
+  <source src="MS.mp4" type="video/mp4">
+  <source src="MS.ogg" type="video/ogg">
+  Your browser does not support HTML video.
+</video>
+
+<br>
+<p>Video courtesy of <a href="https://youtu.be/3H3ur9vMtXs?si=5pOeVpXkaN_i8vh4" target="_blank">Zara Larsson - Midnight Sun (Live)</a>.</p>
+</center>
+
+<br>
+<footer>
+<center>© 2025 Amanda Rosaria Mae Sylvester (2023860202) - This website is created to fulfill the requirement of IMD318 Individual Assignment.</center>
+</footer>
+<br>
+
+</body>
+</html>

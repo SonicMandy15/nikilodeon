@@ -1,0 +1,241 @@
+<html>
+<head>
+<title> Background Information </title>
+<link rel="shortcut icon" type="image/png" href="sakura.png">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" type="text/css" href="style.css">
+
+<style>
+
+.profile-section {
+    padding: 60px 20px;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+}
+
+.main-profile-card {
+    background: white;
+    max-width: 1000px;
+    width: 100%;
+    display: flex; 
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    border-top: 5px solid #ff4da6; 
+    overflow: hidden; 
+    flex-wrap: wrap; 
+}
+
+.profile-img-side {
+    flex: 1;
+    min-width: 300px; 
+}
+
+.profile-img-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.profile-text-side {
+    flex: 1.5;
+    padding: 40px;
+    text-align: left;
+}
+
+.details-list p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    border-bottom: 1px dashed #eee; 
+    padding-bottom: 5px;
+}
+
+.details-list strong {
+    color: #ff4da6;
+    display: inline-block;
+    width: 120px; 
+}
+
+@media (max-width: 768px) {
+    .main-profile-card {
+        flex-direction: column; 
+    }
+    .profile-img-side {
+        height: 300px;
+    }
+}
+
+.family-section {
+    padding: 60px 20px;
+    background-color: #f4f4f9; 
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.family-photo-wrapper {
+    max-width: 900px;
+    margin: 0 auto 50px auto; 
+}
+
+.family-hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.photo-caption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #666;
+}
+
+.family-grid {
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.member-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+    border-top: 4px solid #ff4da6; 
+}
+
+.member-card:hover {
+    transform: translateY(-5px); 
+}
+
+.member-card h3 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.member-card .role {
+    display: block;
+    font-size: 1.0rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ff4da6;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.member-card p {
+    font-size: 1.0rem;
+    color: #555;
+}
+</style>
+
+</head>
+<body>
+
+<div class="navbar"> 
+  <a href="Home.html"; target="_blank">Home Page</a>
+  <a class="active" href="BackInfo.html">Background Information</a>
+  <a href="BackEdu.html"; target="_blank">Background Education</a>
+  <a href="HI.html"; target="_blank">Hobbies & Interests</a>
+  <a href="Gallery.html"; target="_blank">Gallery</a>
+</div>
+
+<section class="profile-section">
+    <div class="main-profile-card">
+        
+        <div class="profile-img-side">
+            <img src="p21.jpg" alt="Eleanor Loviena">
+        </div>
+
+        <div class="profile-text-side">
+            <h1>Meet Eleanor!</h1>
+            <p style="margin-bottom: 25px; line-height: 1.8;">
+Meet this lovely young lady, Eleanor Loviena. An amazing person with a big, bubbly, and headstrong personality, she carves her way into the future with a fiery passion. She is one of my bestest of friends and I'm incredibly lucky to have met her in this lifetime.
+            </p>
+
+            <h2 style="color: #ff4da6; border-bottom: 2px solid #ff4da6; display: inline-block; margin-bottom: 15px;">
+                Personal Details
+            </h2>
+            
+            <div class="details-list">
+                <p><strong>Full Name:</strong> Eleanor Loviena binti Jamaludin</p>
+                <p><strong>Age:</strong> 21</p>
+                <p><strong>Birthday:</strong> 8th January 2005</p>
+                <p><strong>Gender:</strong> Female</p>
+                <p><strong>Nationality:</strong> Malaysian</p>
+                <p><strong>Religion:</strong> Muslim</p>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<section class="family-section">
+    <h2 class="section-title">Meet the Family</h2>
+    
+    <div class="family-photo-wrapper">
+        <img src="p26.jpg" alt="Family Group Photo" class="family-hero-img">
+        <p class="photo-caption">The whole squad together!</p>
+    </div>
+
+    <div class="family-grid">
+        
+        <div class="member-card">
+            <h3>Jamaludin bin Mustapha</h3>
+	    <span class="role">The Chill Joker</span>
+            <p>Always making dad jokes, but still a wonderful father. Can be seen wearing the black winter jacket, standing on the far left with a thumbs-up.</p>
+        </div>
+
+        <div class="member-card">
+            <h3>Rozita binti Mohamad Ibrahim</h3>
+            <span class="role">The Passionate Diva</span>
+            <p>An amazing  mother that makes the best beef rendang in the world. Always seeking for something exciting in life. She's standing next to her husband.</p>
+        </div>
+
+        <div class="member-card">
+            <h3>Eleanor Loviena binti Jamaludin</h3>
+            <span class="role">The Charming</span>
+            <p>The eldest of the siblings and matcha lover #1. Charms her way into people's hearts like it's natural. Can be seen standing behind Faiz wearing a peach hijab and white winter jacket.</p>
+        </div>
+
+        <div class="member-card">
+            <h3>Eleanor Afrina binti Jamaludin</h3>
+            <span class="role">The Outgoing</span>
+            <p>The second eldest of the siblings and matcha lover #2. Loves going out and hanging out with her friends. Can be seen standing on the far right wearing a dark grey-ish jacket and black hijab. </p>
+        </div>
+
+        <div class="member-card">
+            <h3>Faiq Dani bin Jamaludin</h3>
+            <span class="role">The Gamer</span>
+            <p>The second youngest of the siblings and loves to play games all the time. Very helpful with housework. Can be seen wearing a grey-ish winter jacket while giving an awkward thumbs-up.</p>
+        </div>
+
+        <div class="member-card">
+            <h3>Faiz Danish bin Jamaludin</h3>
+            <span class="role">The Cutie</span>
+            <p>The youngest of the siblings. Likes having people paying attention to him playing games on his Ipad. He's the one wearing a white winter jacket in front of his sisters.</p>
+        </div>
+
+    </div>
+</section>
+
+<br>
+<footer>
+<center>© 2025 Amanda Rosaria Mae Sylvester (2023860202) - This website is created to fulfill the requirement of IMD318 Individual Assignment.</center>
+</footer>
+<br>
+
+</body>
+</html> 

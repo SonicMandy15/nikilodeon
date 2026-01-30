@@ -1,0 +1,188 @@
+<html>
+<head>
+<title> Home Page </title>
+<link rel="shortcut icon" type="image/png" href="flower.png">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Page</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1e1e1e, #2d003a);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 1.2s ease forwards;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(8px);
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+        }
+
+        header {
+            text-align: center;
+            padding: 70px 20px;
+            animation: fadeIn 1.3s ease forwards;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #ff77f4, #a86bff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        header p {
+            opacity: 0.8;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .slide-in {
+            opacity: 0;
+            transform: translateX(-40px);
+            animation: slideIn 1s ease forwards;
+        }
+        @keyframes slideIn {
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .info-box {
+            padding: 20px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.06);
+            transition: 0.3s;
+        }
+
+        .info-box:hover {
+            transform: translateY(-6px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            opacity: 0.7;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+
+<style type"text/css">
+a {color: white;}
+a:link{text-decoration:none}
+a:visited{text-decoration:none}
+a:active{text-decoration:none}
+a:hover{text-decoration:underline;color:pink}
+</style>
+
+</head>
+<body>
+
+<script type="text/javascript">
+alert("You are about to enter a personal website.");
+user=prompt("Are you a student of CDIM1105B?","Insert your name here");
+</script>
+
+<header>
+    <h1 class="fade-in">Eleanor Loviena</h1>
+    <p class="fade-in" style="animation-delay: 0.3s;"> Welcome to this website! Feel free to explore and get to know my best friend better! </p>
+</header>
+
+<center>
+<p id="demo"></p>
+
+<script>
+setInterval(myTimer, 1000);
+
+function myTimer() {
+  const d = new Date();
+  document.getElementById("demo").innerHTML = d.toLocaleTimeString();
+}
+</script>
+</center>
+
+<div class="container">
+
+    <div class="card fade-in" style="animation-delay: 0.5s;">
+	<center>
+        <div class="section-title">A Little About Her :D</div>
+	</center>
+        <p> A lively Sarawakian girl who is currently taking Bachelor in Pharmacy (Honors), UiTM in UiTM Puncak Alam Campus. </p>
+    </div>
+
+    <div class="card fade-in" style="animation-delay: 0.7s;">
+	<center>
+        <div class="section-title">Helpful Links for you to Explore <3</div>
+	</center>
+        <div class="info-grid">
+            <div class="info-box slide-in"><a href="BackInfo.html"; target="_blank">Background Information</a></div>
+
+            <div class="info-box slide-in" style="animation-delay: 0.2s;"><a href="BackEdu.html"; target="_blank">Background Education</a></div>
+
+            <div class="info-box slide-in" style="animation-delay: 0.4s;"><a href="HI.html"; target="_blank">Hobbies & Interests</a></div>
+
+            <div class="info-box slide-in" style="animation-delay: 0.6s;"><a href="Gallery.html"; target="_blank">Gallery</a></div>
+        </div>
+    </div>
+
+<div class="card fade-in" style="animation-delay: 0.9s;">
+	<center>
+        <div class="section-title">Her Socials :3</div>
+	</center>
+        <div class="info-grid">
+
+	<div class="info-box slide-in"><a href="https://www.instagram.com/ellloviena?igsh=em95Z2JvemxzNm94"; target="_blank">Instagram</a></div>
+
+        <div class="info-box slide-in" style="animation-delay: 0.2s;"><a href="https://www.tiktok.com/@nnikilodeon?_r=1&_t=ZS-92xQfxpqiam"; target="_blank">TikTok</a></div>
+	</div>
+    </div>
+
+<footer>
+© 2025 Amanda Rosaria Mae Sylvester (2023860202) - This website is created to fulfill the requirement of IMD318 Individual Assignment.
+</footer>
+
+</body>
+</html>
